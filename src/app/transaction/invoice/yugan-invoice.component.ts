@@ -39,8 +39,8 @@ export class YuganInvoiceComponent implements DoCheck {
     const pages: InvoiceLine[][] = [];
     while (remaining.length) {
       const weight = remaining.reduce((sum, line) => sum + cost(line), 0);
-      if (weight <= 4) { pages.push(remaining.splice(0)); break; }
-      const budget = weight <= 10 ? Math.max(1, weight - 4) : 10;
+      if (weight <= 3) { pages.push(remaining.splice(0)); break; }
+      const budget = weight <= 10 ? Math.max(1, weight - 3) : 10;
       const page: InvoiceLine[] = [];
       let used = 0;
       while (remaining.length && (!page.length || used + cost(remaining[0]) <= budget)) {

@@ -58,8 +58,8 @@
       <td class="inv-notes">
         <div class="inv-label">AMOUNT IN WORDS</div>
         <p class="inv-amount-words">{{header.netAmt | numberToWords}} only</p>
-        <div class="inv-payment" *ngIf="header.paidAmt != null"><span>Amount paid <strong>INR {{header.paidAmt | number:'1.0-0'}}</strong></span><span>Balance <strong>INR {{balance | number:'1.0-0'}}</strong></span></div>
-        <div class="inv-cheque" *ngIf="header.paymentType == 2">
+        <div class="inv-payment" *ngIf="false"><span>Amount paid <strong>INR {{header.paidAmt | number:'1.0-0'}}</strong></span><span>Balance <strong>INR {{balance | number:'1.0-0'}}</strong></span></div>
+        <div class="inv-cheque" *ngIf="false">
           Cheque: {{header.chqNo || '—'}} · {{header.chqBank || '—'}}<br>
           Date: {{header.chqDate ? (header.chqDate | date:'dd MMM yyyy') : '—'}} · Amount: {{header.chqAmt | number:'1.0-0'}}
         </div>
