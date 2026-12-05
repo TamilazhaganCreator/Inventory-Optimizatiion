@@ -24,7 +24,7 @@ export class GenericLovService {
   }
 
   getAllItems(collection, field) {
-    return this.db.firestore.collection(collection).orderBy(field).limit(100).get()
+    return this.db.firestore.collection(collection).orderBy(field).get()
   }
 
   getLovItem(): Observable<[any, string,number]> {
