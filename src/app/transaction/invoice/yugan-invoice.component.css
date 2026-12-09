@@ -1,6 +1,6 @@
 :host { display: block; width: 210mm; color: #000; background: white; }
-.yugan-page { position: relative; box-sizing: border-box; width: 210mm; height: 297mm; padding: 15mm 11mm 11mm; display: flex; flex-direction: column; background: #fff; color: #000; font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.35; }
-.yugan-page::before { content: ""; position: absolute; inset: 11mm; border: .25mm solid #000; pointer-events: none; }
+.yugan-page { position: relative; box-sizing: border-box; width: 210mm; height: 297mm; padding: 11mm 8mm 8mm 8mm; display: flex; flex-direction: column; background: #fff; color: #000; font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.35; }
+.yugan-page::before { content: ""; position: absolute; inset: 8mm; border: .25mm solid #000; pointer-events: none; }
 .yugan-page *, .yugan-page *::before, .yugan-page *::after { box-sizing: border-box; }
 .yugan-page table { width: 100%; border-collapse: collapse; table-layout: fixed; border-spacing: 0; margin: 0; }
 .yugan-page th, .yugan-page td { border-radius: 0; text-align: left; font-weight: normal; vertical-align: top; padding: 0; }
@@ -120,7 +120,7 @@
 
 /* Preserve the temporary address and clear company signature in the
    original, lighter invoice layout. */
-.inv-factory { margin-top: 1.5mm !important; font-size: 10pt !important; }
+.inv-factory { margin-top: 1.5mm !important; font-size: 10pt !important; visibility: hidden; }
 .inv-supply strong { max-width: 57%; }
 .inv-signature > strong { font-size: 11pt; font-weight: 700; }
 

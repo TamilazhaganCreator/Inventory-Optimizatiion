@@ -78,7 +78,7 @@ export class SalestransactionComponent implements OnInit {
   @ViewChild("custNameInput", { static: false }) private custNameInput: ElementRef;
   private alphaNumericRegex: RegExp = /^[a-zA-Z0-9\/._-]*$/
   private tenNumberWithTwoDigitsFormatRegex: RegExp = /^\d{0,10}(?:\.\d{0,2})?$/;
-  billShow: boolean = true
+  billShow: boolean = false
 
   constructor(private lovService: GenericLovService, private global: GlobalService, private service: TransactionService,
     private router: ActivatedRoute, private masterService: MasterService, private routerChange: Router) {
